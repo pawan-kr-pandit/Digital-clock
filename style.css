@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.clock-wrapper {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 60px 80px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    min-width: 500px;
+}
+
+.date-display {
+    font-size: 28px;
+    color: #ffffff;
+    font-weight: 500;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 2px;
+}
+
+.time-display {
+    font-size: 80px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', monospace;
+}
+
+.seconds-display {
+    font-size: 70px;
+    color: #ffd700;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    letter-spacing: 5px;
+    font-family: 'Courier New', monospace;
+}
+
+.am-pm {
+    font-size: 32px;
+    color: #ffffff;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 3px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .clock-wrapper {
+        min-width: 90%;
+        padding: 40px 30px;
+    }
+    
+    .time-display {
+        font-size: 50px;
+        letter-spacing: 3px;
+    }
+    
+    .date-display {
+        font-size: 20px;
+    }
+    
+    .seconds-display {
+        font-size: 45px;
+    }
+    
+    .am-pm {
+        font-size: 24px;
+    }
+}
+
