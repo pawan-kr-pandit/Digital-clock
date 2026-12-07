@@ -25,10 +25,18 @@ Developed a Digital Clock using HTML, CSS, and JavaScript with real-time date, t
 
 ## How to Run
 
-1. Download or clone the project
+1. Clone the project:
+
+   ```bash
+   git clone https://github.com/pawan-kr-pandit/Digital-clock.git
+   ```
 2. Open the project folder
 3. Run `index.html` in any web browser
 
 ## Author
 
 Pawan
+
+## License
+
+See [LICENSE](LICENSE).
