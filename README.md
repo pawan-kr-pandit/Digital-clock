@@ -1,42 +1,26 @@
 # Digital Clock
 
-Developed a Digital Clock using HTML, CSS, and JavaScript with real-time date, time, seconds, and AM/PM display along with a responsive modern UI.
+A JavaScript clock that shows local time in 12-hour format with seconds, AM/PM and the current date.
 
-## Features
+![Digital clock showing the local date and time](preview.jpg)
 
-- Real-time clock updates every second
-- Current date display with day, month, and year
-- Hours, minutes, and seconds display
-- AM/PM format support
-- Modern glassmorphism UI design
-- Responsive design for desktop and mobile devices
+## Run locally
 
-## Technologies Used
+```bash
+git clone https://github.com/pawan-kr-pandit/Digital-clock.git
+cd Digital-clock
+```
 
-- HTML
-- CSS
-- JavaScript
+Open [index.html](index.html) in a browser from the downloaded folder. No build step is required.
 
-## Project Files
+## How it works
 
-- `index.html` – Structure of the digital clock
-- `style.css` – Styling and responsive design
-- `script.js` – Real-time clock functionality
+`updateClock()` reads the device clock with `new Date()` and updates the display every second. The time follows the device settings.
 
-## How to Run
+See [script.js](script.js) for the logic and [style.css](style.css) for the layout.
 
-1. Clone the project:
+## Try it
 
-   ```bash
-   git clone https://github.com/pawan-kr-pandit/Digital-clock.git
-   ```
-2. Open the project folder
-3. Run `index.html` in any web browser
+Compare the display with the device clock. Watch the seconds roll from 59 to 00 and check that the minutes advance.
 
-## Author
-
-Pawan
-
-## License
-
-See [LICENSE](LICENSE).
+[License](LICENSE)
